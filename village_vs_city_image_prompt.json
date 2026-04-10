@@ -1,0 +1,55 @@
+{
+  "title": "Village vs City Split World",
+  "type": "image_generation",
+  "style": "Hyper-realistic, cinematic, highly detailed, 4K",
+  "aspect_ratio": "1:1",
+  "composition": "Split screen (left vs right)",
+  "camera": {
+    "angle": "wide angle",
+    "view": "eye-level",
+    "depth": "deep focus"
+  },
+  "lighting": {
+    "left_side": "warm sunrise lighting, soft golden tones",
+    "right_side": "cool urban lighting with neon highlights and artificial lights"
+  },
+  "scenes": {
+    "left_side": {
+      "theme": "Traditional Village Life",
+      "elements": [
+        "green paddy fields",
+        "farmer ploughing with bullocks",
+        "small hut houses",
+        "coconut trees",
+        "river flowing nearby",
+        "birds flying in the sky"
+      ],
+      "mood": "peaceful, natural, calm"
+    },
+    "right_side": {
+      "theme": "Modern City Life",
+      "elements": [
+        "skyscrapers and IT parks",
+        "busy traffic with cars and buses",
+        "people walking with smartphones",
+        "digital billboards",
+        "flyovers and metro trains",
+        "crowded streets"
+      ],
+      "mood": "fast-paced, busy, energetic"
+    }
+  },
+  "contrast": "Strong visual contrast between nature and urbanization",
+  "color_palette": {
+    "left": "earthy greens, browns, warm yellows",
+    "right": "cool blues, greys, neon accents"
+  },
+  "details": [
+    "ultra HD",
+    "sharp focus",
+    "high dynamic range",
+    "realistic textures",
+    "cinematic composition"
+  ],
+  "message": "A visual comparison of simple village life and fast-paced urban lifestyle"
+}
